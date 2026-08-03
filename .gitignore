@@ -1,0 +1,13 @@
+# Node / Expo
+client/node_modules/
+client/.expo/
+client/dist/
+
+# .NET
+server/**/bin/
+server/**/obj/
+server/**/*.user
+
+# General
+.DS_Store
+*.log
